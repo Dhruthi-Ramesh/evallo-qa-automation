@@ -6,7 +6,7 @@ module.exports = defineConfig({
   retries: 0,
   use: {
     baseURL: 'https://staging.app.evallo.org',
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
   },
